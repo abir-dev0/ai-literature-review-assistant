@@ -46,4 +46,4 @@ ScholarMind AI is a premium, research-grade platform designed to accelerate lite
 4. **Discover**: View global insights and individual breakdowns in a clean, organized dashboard.
 
 ## 📄 License
-© 2026 @ ScholarMindAI. All Rights Reserved.
+© 2026 ScholarMindAI. All Rights Reserved.
