@@ -2,8 +2,6 @@
 
 ScholarMind AI is a premium, research-grade platform designed to accelerate literature reviews by synthesizing multiple academic papers into structured, actionable insights. Using a sophisticated two-step AI pipeline, it identifies key contributions, compares methodologies, and exposes hidden research gaps across your entire corpus.
 
-![ScholarMind AI Preview](https://github.com/abir-dev0/ai-literature-review-assistant/raw/main/frontend/src/assets/hero.png) *Note: Add your own screenshot here*
-
 ## 🚀 Key Features
 
 - **Parallel Ingestion**: Upload dozens of PDF papers simultaneously.
@@ -18,25 +16,6 @@ ScholarMind AI is a premium, research-grade platform designed to accelerate lite
 - **Backend**: Python, FastAPI, LangChain, Gemini 2.5 Flash (Google Generative AI).
 - **Frontend**: React.js, Custom Vanilla CSS (Glassmorphism & High-end animations).
 - **Processing**: Asyncio for parallel paper analysis.
-
-## ⚙️ Setup Instructions
-
-### Backend (Python)
-1. Navigate to the `backend` directory.
-2. Create a virtual environment: `python -m venv venv`
-3. Activate it: `venv\Scripts\activate` (Windows) or `source venv/bin/activate` (Mac/Linux)
-4. Install dependencies: `pip install -r requirements.txt`
-5. Create a `.env` file and add your Google API Key:
-   ```
-   GOOGLE_API_KEY=your_api_key_here
-   ```
-6. Start the server: `uvicorn main:app --reload`
-
-### Frontend (React)
-1. Navigate to the `frontend` directory.
-2. Install dependencies: `npm install`
-3. Start the development server: `npm run dev`
-4. Open your browser at `http://localhost:5173`
 
 ## 🧩 How It Works
 
